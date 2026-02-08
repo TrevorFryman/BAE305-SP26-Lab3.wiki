@@ -22,9 +22,10 @@ Soldering material, Solder protoboard, and 8 Resistors
 * Create an Excel for data collection 
 
 ## Procedures
-### Objective 1: Learning Soldering
+### Objective 1: Learn Soldering
 
 ### Objective 2: Analyze a Circuit
+
 # Results
 
 ## Discussion
