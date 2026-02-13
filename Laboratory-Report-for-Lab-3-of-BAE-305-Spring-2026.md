@@ -23,18 +23,20 @@ Soldering material, Solder protoboard, and 8 Resistors
 
 ## Procedures
 ### Objective 1: Learn Soldering
-Part 1-Series Circuit
+**Part 1-Series Circuit**
 1. Use the DMM to measure the actual value of the resistors. Record the results in the table.
 2. Build the series circuit shown below:
 <img width="536" height="522" alt="image" src="https://github.com/user-attachments/assets/65f57a53-9ab0-4f9a-b93e-323b2d7c1cc3" />
+
 Diagram 1: A simple series circuit
+
 * Place the resistors in series
 * Solder the resistors together on a solder breadboard
 * Attach two wires (one to the beginning and one to the end of the series).
 > * only solder one end of these wires; the other will be connected to the DCPS.
 
 ### Objective 2: Analyze a Circuit
-Part 1 continued:
+**Part 1 continued:**
 1. Set the DCPS to 10V DC and connect the circuit to it.
 2. Measure the voltage drop across each resistor in the circuit. Record the results in the table.
 > * Remember that voltage must be measured in PARALLEL.
@@ -42,28 +44,32 @@ Part 1 continued:
 > * Make sure the DMM is set to DC
 > * Remember that current must be measured in SERIES.
 
-Part 2-Parallel Circuit
+**Part 2-Parallel Circuit**
 
-2.1: KCL
+**2.1: KCL**
 1. Use the DMM to measure the actual value of the resistors. Record the results in the table.
 2. Build the circuit shown below on a regular prototyping breadboard.
 <img width="1229" height="507" alt="image" src="https://github.com/user-attachments/assets/a5d05af7-0d1e-4d9b-956e-083453694c3d" />
+
 Diagram 2: A simple parallel circuit 
+
 3. Verify that the DCPS is set to 12 volts
 > * Make sure it is set within .1V of the stated voltage
 4. Use the DMM to measure the current through the resistors in the circuit. Record the results in the table.
 > * Make sure the DMM is set to DC
 > * Remember that current must be measured in SERIES.
 
-2.2-KVL:
+**2.2-KVL:**
 1. Measure the voltage across all resistors in the circuit. Record the results in the table.
 > * Remember that voltage must be measured in PARALLEL.
 2. Calculate the expected voltage drop of each resistor using Ohm's Law with the resistances and currents you recorded. 
 
-2.3-Thevenin and Norton
+**2.3-Thevenin and Norton**
 1. Remove R(5). The circuit should look as follows:
 <img width="923" height="626" alt="image" src="https://github.com/user-attachments/assets/136a540c-2015-45ad-96d1-cc7b512ab3bc" />
+
 Diagram 3: How the circuit should look after removing R(5).
+
 > * Notice that the current, I(3), only goes through R(4) now.
 2. Measure the voltage across R(4).
 > * This is where the load would be applied. It is the same as V(TH).
