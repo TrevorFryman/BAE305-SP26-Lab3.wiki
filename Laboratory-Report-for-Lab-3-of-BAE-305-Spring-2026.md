@@ -25,8 +25,9 @@ Soldering material, Solder protoboard, and 8 Resistors
 ### Objective 1: Learn Soldering
 Part 1-Series Circuit
 1. Use the DMM to measure the actual value of the resistors. Record the results in the table.
-2. Build the parallel circuit shown below:
-
+2. Build the series circuit shown below:
+<img width="536" height="522" alt="image" src="https://github.com/user-attachments/assets/65f57a53-9ab0-4f9a-b93e-323b2d7c1cc3" />
+Diagram 1: A simple series circuit
 * Place the resistors in series
 * Solder the resistors together on a solder breadboard
 * Attach two wires (one to the beginning and one to the end of the series).
@@ -46,7 +47,8 @@ Part 2-Parallel Circuit
 2.1: KCL
 1. Use the DMM to measure the actual value of the resistors. Record the results in the table.
 2. Build the circuit shown below on a regular prototyping breadboard.
-
+<img width="1229" height="507" alt="image" src="https://github.com/user-attachments/assets/a5d05af7-0d1e-4d9b-956e-083453694c3d" />
+Diagram 2: A simple parallel circuit 
 3. Verify that the DCPS is set to 12 volts
 > * Make sure it is set within .1V of the stated voltage
 4. Use the DMM to measure the current through the resistors in the circuit. Record the results in the table.
@@ -60,11 +62,16 @@ Part 2-Parallel Circuit
 
 2.3-Thevenin and Norton
 1. Remove R(5). The circuit should look as follows:
-
+<img width="923" height="626" alt="image" src="https://github.com/user-attachments/assets/136a540c-2015-45ad-96d1-cc7b512ab3bc" />
+Diagram 3: How the circuit should look after removing R(5).
 > * Notice that the current, I(3), only goes through R(4) now.
 2. Measure the voltage across R(4).
 > * This is where the load would be applied. It is the same as V(TH).
-3. 
+3. Measure the current using the DMM connected to the terminals of R(4). 
+> * This will act as a short circuit. It will allow us to measure I(N).
+4. Remove the DCPS and connect R(1) to the dissconnected ends of R(3) or R(4) with a single wire.
+5. Measure the resistance for the whole passive circuit to find the equivalent resistance.
+> * The DMM should be used as an Ohm meter here. The value found is R(TH) 
 
 # Results
 
