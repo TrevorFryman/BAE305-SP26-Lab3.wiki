@@ -85,6 +85,7 @@ Voltage drop across each resistor in the series circuit found in diagram 1 and t
 
 <img width="685" height="390" alt="image" src="https://github.com/user-attachments/assets/8cf69bb4-e31e-4490-9c87-d1affa180144" />
 
+Table 1: Voltage drop and Current measurements.
 
 ## Discussion
 
