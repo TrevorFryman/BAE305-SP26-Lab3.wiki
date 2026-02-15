@@ -80,6 +80,11 @@ Diagram 3: How the circuit should look after removing R(5).
 > * The DMM should be used as an Ohm meter here. The value found is R(TH) 
 
 # Results
+Part 1- Series Circuit
+Voltage drop across each resistor in the series circuit found in diagram 1 and the current through the circuit.
+
+<img width="685" height="390" alt="image" src="https://github.com/user-attachments/assets/8cf69bb4-e31e-4490-9c87-d1affa180144" />
+
 
 ## Discussion
 
