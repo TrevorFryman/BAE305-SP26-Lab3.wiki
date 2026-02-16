@@ -111,6 +111,17 @@ Table 4: Thevenin and Norton Values.
 
 
 ## Discussion
+Discussion Question 1. Are the measured currents in agreement with Kirchhoff’s Current Law? 
+
+Yes, the currents are in agreement with Kirchhoff's current law. The total current of the circuit is equal to the current through the first resistor, which in our case is equal to approximately 1.8 mA. The current through resistor one is also equal to the sum of currents through R2/3, R4, and R5/L, which were found to be 1.926mA, which is close to the expected current but slightly high. 
+
+Discussion Question 2. Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law? 
+
+Our voltages do not agree with Kirchhoff's Voltage Law. There may have been an error when finding the current, as a small enough current is almost impossible to accurately find with the given equipment in lab. This can also explain the slight discrepancy found in discussion problem 1 where our currents did not add up effectively.  
+
+
 
 ## Conclusion
+
+
 
