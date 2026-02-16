@@ -80,7 +80,7 @@ Diagram 3: How the circuit should look after removing R(5).
 > * The DMM should be used as an Ohm meter here. The value found is R(TH) 
 
 # Results
-Part 1- Series Circuit
+Part 1: Series Circuit
 Voltage drop across each resistor in the series circuit found in diagram 1 and the current through the circuit.
 
 <img width="550" height="300" alt="image" src="https://github.com/user-attachments/assets/8cf69bb4-e31e-4490-9c87-d1affa180144" />
@@ -99,6 +99,9 @@ Part 2.2: KVL
 Using the same circuit, the following voltages were found using the DMM and calculated using Ohm's Law.
 <img width="910" height="345" alt="image" src="https://github.com/user-attachments/assets/139e3d1e-5456-4396-a03a-c23750535cc7" />
 
+
+
+Part 2.3: Thevenin and Norton
 
 Table 3: Found and Calculated Voltages.
 ## Discussion
