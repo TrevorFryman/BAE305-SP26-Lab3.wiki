@@ -121,6 +121,18 @@ Discussion Question 2. Compare the measured values and the calculated values. Ar
 
 Our voltages do not agree with Kirchhoff's Voltage Law. There may have been an error when finding the current, as a small enough current is almost impossible to accurately find with the given equipment in lab. This can also explain the slight discrepancy found in discussion problem 1 where our currents did not add up effectively.  
 
+Discussion Question 3. 
+
+
+Discussion Question 4. 
+
+Using the following ChatGPT prompt, we were able to deduce that all calculated values are in agreement with the measured values. Thevenin Resistance is within .002 kOhms of each other (3.818 kOhms for measured and 3.82 kOhms for calculated) and Norton Current is within .03 mA of each other (2.56 mA for measured and 2.59 mA for calculated). Thevenin Voltage is within a reasonable range. However, there is a difference of .17 V between the two (9.73 for measured and 9.9 for calculated). 
+
+<img width="640" height="495" alt="image" src="https://github.com/user-attachments/assets/7dc3b7f3-a9ca-4d78-bf1c-b49b641ec53b" />
+
+
+
+
 
 
 ## Conclusion
