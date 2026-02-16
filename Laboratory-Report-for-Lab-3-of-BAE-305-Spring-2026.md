@@ -87,6 +87,12 @@ Voltage drop across each resistor in the series circuit found in diagram 1 and t
 
 Table 1: Voltage drop and Current measurements.
 
+
+Part 2.1: KCL
+After checking the Lead Connexion and DMM, the following currents were found in the parallel circuit.
+<img width="715" height="285" alt="image" src="https://github.com/user-attachments/assets/567fa9ff-6769-4561-98f9-c0accbb0a2f9" />
+Table 2: Current through Parallel Resistors.
+
 ## Discussion
 
 ## Conclusion
