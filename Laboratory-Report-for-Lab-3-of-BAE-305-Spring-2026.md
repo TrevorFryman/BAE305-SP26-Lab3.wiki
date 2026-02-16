@@ -100,10 +100,16 @@ Using the same circuit, the following voltages were found using the DMM and calc
 <img width="910" height="345" alt="image" src="https://github.com/user-attachments/assets/139e3d1e-5456-4396-a03a-c23750535cc7" />
 
 
+Table 3: Found and Calculated Voltages.
 
 Part 2.3: Thevenin and Norton
+Using circuit analysis we were able to find the following values:
 
-Table 3: Found and Calculated Voltages.
+<img width="650" height="255" alt="image" src="https://github.com/user-attachments/assets/1db1d3a9-3179-4875-8e1c-b0cd2e31df0c" />
+
+Table 4: Thevenin and Norton Values.
+
+
 ## Discussion
 
 ## Conclusion
