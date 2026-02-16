@@ -93,6 +93,12 @@ After checking the Lead Connexion and DMM, the following currents were found in 
 <img width="715" height="285" alt="image" src="https://github.com/user-attachments/assets/567fa9ff-6769-4561-98f9-c0accbb0a2f9" />
 Table 2: Current through Parallel Resistors.
 
+
+
+Part 2.2: KVL
+Using the same circuit, the following voltages were found using the DMM and calculated using Ohm's Law.
+<img width="910" height="345" alt="image" src="https://github.com/user-attachments/assets/139e3d1e-5456-4396-a03a-c23750535cc7" />
+Table 3: Found and Calculated Voltages.
 ## Discussion
 
 ## Conclusion
