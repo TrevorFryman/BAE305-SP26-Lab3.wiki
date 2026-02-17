@@ -138,7 +138,7 @@ Using the following ChatGPT prompt, we were able to deduce that all calculated v
 ## Conclusion
 
 
-Learning how the parallel and series circuits work utilizing KVL, KCL, and Thevenin-Norton was the most important part of the lab conceptually. Seeing with both the equations and the multimeter how all of the currents and voltages relate to each other was very beneficial to see first hand. Getting the opportunity to get to solder the various components to the breadboard was also a very key component in this lab. Building that specific skill can be incredibly beneficial for us in the future and getting to learn the basics behind circuit board soldering was helpful.
+Learning how the parallel and series circuits work utilizing KVL, KCL, and Thevenin-Norton was the most important part of the lab conceptually. Seeing with both the equations and the multimeter how all of the currents and voltages relate to each other was very beneficial to see first hand. Getting the opportunity to get to solder the various components to the breadboard was also a very key component in this lab. Building that specific skill can be incredibly beneficial for us in the future and getting to learn the basics behind circuit board soldering was helpful. As mentioned in Discussion Question 2, some of our values do not align with KVL, so making sure we take the measurements and calculate the values correctly will me emphasized next lab.
 
 
 
