@@ -35,6 +35,10 @@ Diagram 1: A simple series circuit
 * Attach two wires (one to the beginning and one to the end of the series).
 > * only solder one end of these wires; the other will be connected to the DCPS.
 
+<img width="454" height="605" alt="image" src="https://github.com/user-attachments/assets/9779f071-b066-4cd6-992c-946c7486a66d" />
+
+> Image 1: Soldering wires together on a solder breadboard.
+
 ### Objective 2: Analyze a Circuit
 **Part 1 continued:**
 1. Set the DCPS to 10V DC and connect the circuit to it.
@@ -43,6 +47,10 @@ Diagram 1: A simple series circuit
 3. Measure the current in the circuit. Record the results in the table.
 > * Make sure the DMM is set to DC
 > * Remember that current must be measured in SERIES.
+
+<img width="454" height="605" alt="image" src="https://github.com/user-attachments/assets/e9481a42-b063-4002-a64b-cf2846237a79" />
+
+> Image 2: Measuring the current through the series circuit.
 
 **Part 2-Parallel Circuit**
 
@@ -79,6 +87,9 @@ Diagram 3: How the circuit should look after removing R(5).
 5. Measure the resistance for the whole passive circuit to find the equivalent resistance.
 > * The DMM should be used as an Ohm meter here. The value found is R(TH) 
 
+<img width="454" height="605" alt="image" src="https://github.com/user-attachments/assets/fee3e3e8-e745-4fe9-80ed-fd291d8a7fa5" />
+
+>Figure 3: Finding the R(TH) of the circuit.
 # Results
 Part 1: Series Circuit
 Voltage drop across each resistor in the series circuit found in diagram 1 and the current through the circuit.
