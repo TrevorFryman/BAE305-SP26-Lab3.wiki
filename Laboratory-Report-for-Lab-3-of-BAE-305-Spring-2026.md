@@ -136,6 +136,8 @@ Our voltages do not agree with Kirchhoff's Voltage Law. There may have been an e
 Discussion Question 3. Calculate the power delivered by the power supply and the power dissipated by the resistors. Is the total power delivered equal to the total power dissipated?
 
 Power is equal to voltage times the current. Therefore, to find the power in, you must take the voltage supplied to the circuit and multiply it by the total current. This Value will be equal to the total amount of power into the circuit. The power supply generates power therefor it is a positive value. Next, for each resistor, the power can be found by multiplying the value of the resistor (in Ohms) times the current squared (in Amps). The resistors dissipate power; it will be a negative number. The sum of these power numbers should equal zero.
+
+
 <img width="369" height="297" alt="image" src="https://github.com/user-attachments/assets/ca28d2e0-438b-4547-95c8-104de0be36bf" />
 
 > Table 5: Power values found in the circuit
