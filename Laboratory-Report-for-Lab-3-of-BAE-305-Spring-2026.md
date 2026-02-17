@@ -119,14 +119,21 @@ Yes, the currents are in agreement with Kirchhoff's current law. The total curre
 
 Discussion Question 2. Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law? 
 
-Our voltages do not agree with Kirchhoff's Voltage Law. There may have been an error when finding the current, as a small enough current is almost impossible to accurately find with the given equipment in lab. This can also explain the slight discrepancy found in discussion problem 1 where our currents did not add up effectively.  
+Our voltages do not agree with Kirchhoff's Voltage Law. There may have been an error when finding the current, as a small enough current is almost impossible to accurately find with the given equipment in lab. This can also explain the slight discrepancy found in the discussion problem 1 where our currents did not add up effectively.  
 
-Discussion Question 3. 
+Discussion Question 3. Calculate the power delivered by the power supply and the power dissipated by the resistors. Is the total power delivered equal to the total power dissipated?
+
+Power is equal to voltage times the current. Therefore, to find the power in, you must take the voltage supplied to the circuit and multiply it by the total current. This Value will be equal to the total amount of power into the circuit. The power supply generates power therefor it is a positive value. Next, for each resistor, the power can be found by multiplying the value of the resistor (in Ohms) times the current squared (in Amps). The resistors dissipate power; it will be a negative number. The sum of these power numbers should equal zero.
+<img width="369" height="297" alt="image" src="https://github.com/user-attachments/assets/ca28d2e0-438b-4547-95c8-104de0be36bf" />
+
+> Table 5: Power values found in the circuit
+
+Given that the total power does not equal zero, there must be an error somewhere within our calculation. However, the value is positive. This means that it is possible that not all the power was dissipated in the circuit.
 
 
 Discussion Question 4. 
 
-Using the following ChatGPT prompt, we were able to deduce that all calculated values are in agreement with the measured values. Thevenin Resistance is within .002 kOhms of each other (3.818 kOhms for measured and 3.82 kOhms for calculated) and Norton Current is within .03 mA of each other (2.56 mA for measured and 2.59 mA for calculated). Thevenin Voltage is within a reasonable range. However, there is a difference of .17 V between the two (9.73 for measured and 9.9 for calculated). 
+Using the following ChatGPT prompt, we were able to deduce that all calculated values are in agreement with the measured values. Thevenin Resistance is within .002 kOhms of each other (3.818 kOhms for measured and 3.82 kOhms for calculated), and Norton Current is within .03 mA of each other (2.56 mA for measured and 2.59 mA for calculated). Thevenin Voltage is within a reasonable range. However, there is a difference of .17 V between the two (9.73 for measured and 9.9 for calculated). 
 
 <img width="640" height="495" alt="image" src="https://github.com/user-attachments/assets/7dc3b7f3-a9ca-4d78-bf1c-b49b641ec53b" />
 
