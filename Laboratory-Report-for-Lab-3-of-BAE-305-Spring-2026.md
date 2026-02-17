@@ -90,6 +90,7 @@ Diagram 3: How the circuit should look after removing R(5).
 <img width="454" height="605" alt="image" src="https://github.com/user-attachments/assets/fee3e3e8-e745-4fe9-80ed-fd291d8a7fa5" />
 
 >Figure 3: Finding the R(TH) of the circuit.
+
 # Results
 Part 1: Series Circuit
 Voltage drop across each resistor in the series circuit found in diagram 1 and the current through the circuit.
@@ -157,7 +158,4 @@ Using the following ChatGPT prompt, we were able to deduce that all calculated v
 
 
 Learning how the parallel and series circuits work utilizing KVL, KCL, and Thevenin-Norton was the most important part of the lab conceptually. Seeing with both the equations and the multimeter how all of the currents and voltages relate to each other was very beneficial to see first hand. Getting the opportunity to get to solder the various components to the breadboard was also a very key component in this lab. Building that specific skill can be incredibly beneficial for us in the future and getting to learn the basics behind circuit board soldering was helpful. As mentioned in Discussion Question 2, some of our values do not align with KVL, so making sure we take the measurements and calculate the values correctly will me emphasized next lab.
-
-
-
 
